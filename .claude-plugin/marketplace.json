@@ -1,0 +1,5 @@
+{
+  "name": "claude-session-icons",
+  "owner": { "name": "VladislavDurden" },
+  "plugins": [{ "name": "session-icons", "source": "./" }]
+}
