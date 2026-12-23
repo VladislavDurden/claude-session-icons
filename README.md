@@ -2,12 +2,9 @@
 
 Give every Claude Code session an emoji icon in front of its title, so a long sidebar of sessions is easy to scan at a glance.
 
-```
-🐛 Fix header overlap on mobile
-🎨 Restyle the bonus cards
-🔀 Rebase feature branch onto main
-🧪 Add tests for the wallet hook
-```
+![Session titles in a sidebar get emoji icons one by one; a new session gets its icon once its title appears](assets/demo.gif)
+
+<sub>Illustration of the effect, not a screenshot of the app.</sub>
 
 ## How it works
 
